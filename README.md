@@ -1,18 +1,18 @@
-# 🌐 Personal Portfolio Website
+# Personal Portfolio Website
 
-This is my personal portfolio website developed using **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**. It showcases my education, technical skills, projects, certifications, experience, and contact information in a modern, responsive, and interactive interface.
+This is my personal portfolio website developed using React, Vite, Tailwind CSS, and Framer Motion. It showcases my education, technical skills, projects, certifications, experience, and contact information through a modern and responsive design.
 
-## 🔗 Live Website
+## Live Website
 
-**Portfolio:** https://https://sanskruti-dahiphale.vercel.app/
+Portfolio:  
+https://sanskruti-dongare.vercel.app/
 
-## 📂 GitHub Repository
+## GitHub Repository
 
-**GitHub:** https://github.com/sanskrutidahiphale/personal-portfolio
+GitHub:  
+https://github.com/Sanskrutii-21d/personal-portfolio-
 
----
-
-## 🚀 Tech Stack
+## Technologies Used
 
 - React.js
 - Vite
@@ -22,23 +22,21 @@ This is my personal portfolio website developed using **React**, **Vite**, **Tai
 - Lucide React
 - JavaScript (ES6+)
 
----
+## Features
 
-## ✨ Features
-
-- Responsive design for desktop and mobile
-- Modern UI with animations and hover effects
+- Responsive design for desktop, tablet, and mobile
+- Modern dark-themed interface
+- Smooth scrolling navigation
+- Interactive animations and hover effects
 - Home, About, Education, Skills, Projects, Experience, Certifications, and Contact sections
 - Resume download option
 - GitHub and LinkedIn profile links
-- Smooth scrolling navigation
-- Professional dark theme
+- Contact section
+- Fast development and build process using Vite
 
----
+## Project Structure
 
-## 📁 Project Structure
-
-```
+```text
 src/
 ├── components/
 ├── sections/
@@ -48,54 +46,45 @@ src/
 └── main.jsx
 
 public/
-```
-
----
-
-## ⚙️ Installation
+Installation
 
 Clone the repository:
 
-```bash
-git clone https://github.com/sanskrutidahiphale/personal-portfolio.git
-```
+git clone https://github.com/Sanskrutii-21d/personal-portfolio.git
 
 Go to the project folder:
 
-```bash
 cd personal-portfolio
-```
 
-Install dependencies:
+Install the required dependencies:
 
-```bash
 npm install
-```
 
-Run the project:
+Run the development server:
 
-```bash
 npm run dev
-```
+Build for Production
 
----
+To create a production build:
 
-## 🏗️ Build for Production
-
-```bash
 npm run build
-```
 
----
+To preview the production build:
 
-## 👩‍💻 Author
+npm run preview
 
-**Sanskruti Dahiphale**
+Author
 
-- GitHub: https://github.com/sanskrutidahiphale
-- LinkedIn: https://www.linkedin.com/in/sanskruti-dahiphale-0b6391320/
-- Email: sanskrutidahiphale475@gmail.com
+Sanskruti Dongare
 
----
+GitHub:
+https://github.com/Sanskrutii-21
 
-© 2026 Sanskruti Dahiphale. All Rights Reserved.
+Email:
+sanskrutidongare8@gmail.com
+
+License
+
+This project is created for personal and educational purposes.
+
+© 2026 Sanskruti Dongare. All Rights Reserved.
